@@ -1,0 +1,2 @@
+[{"heading":1,"name":"price","type":"integer"},{"name":"quantity","type":"integer"},{"name":"net","type":"integer","formula":"price*quantity"}]
+[1250,4,{"formula":"price*quantity-500","value":4500}]

@@ -1,0 +1,21 @@
+exit: 1
+products.jsonl:2:A: warning: formula override
+products.jsonl:2:A: error: formula override in a column of type string
+products.jsonl:3:C: warning: formula override
+products.jsonl:3:C: error: override without 'formula'
+products.jsonl:4:C: warning: formula override
+products.jsonl:4:C: error: override without 'value'
+products.jsonl:5:C: warning: formula override
+products.jsonl:5:C: error: override: syntax error: unexpected end of formula
+products.jsonl:6:C: warning: formula override
+products.jsonl:6:C: error: override 'value' must be an integer
+products.jsonl:7:C: warning: formula override
+products.jsonl:7:C: error: override 'formula' must be a string
+products.jsonl:8:C: warning: formula override
+products.jsonl:8:C: error: override: formula refers to unknown column 'nett'
+products.jsonl:9:C: warning: formula override
+products.jsonl:9:C: error: override: formula refers to column 'product' of type string
+products.jsonl:10:C: warning: formula override
+products.jsonl:10:C: warning: unknown property "note" in formula override
+products.jsonl:11:C: warning: formula override
+products.jsonl:11:C: error: stale value 3, expected 2

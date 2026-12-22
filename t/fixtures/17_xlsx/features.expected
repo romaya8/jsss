@@ -1,0 +1,8 @@
+exit: 0
+features.xlsx:Report:: warning: chart not converted
+features.xlsx:Report:: warning: conditional formatting not converted
+features.xlsx:Report:: warning: data validation not converted
+features.xlsx:Report:: warning: visual formatting not converted
+features.xlsx:Report:A2: warning: comment not converted
+features.xlsx:Report:A6: warning: merged cells A6:B6 not converted, value kept
+features.xlsx:Report:C3: warning: formula SUM(B2:B3) not supported, value kept

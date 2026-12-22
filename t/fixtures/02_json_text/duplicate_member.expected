@@ -1,0 +1,2 @@
+exit: 1
+products.jsonl:1: error: invalid JSON at character 32: duplicate member name "name"

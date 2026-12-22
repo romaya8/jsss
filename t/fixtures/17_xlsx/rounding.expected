@@ -1,0 +1,20 @@
+exit: 0
+rounding.xlsx:Average:B: warning: no fixed scale fits, imported as number
+rounding.xlsx:Average:B2: warning: formula AVERAGE(C2:D2)/3 not supported, value kept
+rounding.xlsx:Average:B3: warning: formula AVERAGE(C3:D3)/3 not supported, value kept
+rounding.xlsx:Average:B4: warning: formula AVERAGE(C4:D4)/3 not supported, value kept
+rounding.xlsx:Mismatch:B: warning: no fixed scale fits, imported as number
+rounding.xlsx:Mismatch:B2: warning: formula C2/1.2 not supported, value kept
+rounding.xlsx:Mismatch:B3: warning: formula C3/1.2 not supported, value kept
+rounding.xlsx:Mismatch:B4: warning: formula C4/1.2 not supported, value kept
+rounding.xlsx:Range:B: warning: no fixed scale fits, imported as number
+rounding.xlsx:Range:B2: warning: formula C2*1e14/3 not supported, value kept
+rounding.xlsx:Range:B3: warning: formula C3*1e14/3 not supported, value kept
+rounding.xlsx:Range:B4: warning: formula C4*1e14/3 not supported, value kept
+rounding.xlsx:Order:B: warning: no fixed scale fits, imported as number
+rounding.xlsx:Order:B2: warning: formula D2*2 not supported, value kept
+rounding.xlsx:Order:B3: warning: formula D3*2 not supported, value kept
+rounding.xlsx:Order:B4: warning: formula D4*2 not supported, value kept
+rounding.xlsx:Order:C: warning: formula D2*3 does not reproduce the cached values, values kept
+rounding.xlsx:Order:D: warning: formula E2/1.2 rounded to 2 decimals
+rounding.xlsx:Filldown:B: warning: formula C2/1.2 on empty rows, imported as empty

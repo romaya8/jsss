@@ -1,0 +1,2 @@
+exit: 1
+products.jsonl:1: error: title row without a column definition row

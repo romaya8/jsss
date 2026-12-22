@@ -1,0 +1,4 @@
+[{"heading":1,"name":"item","title":"Item","type":"string","width":11.5},{"name":"min","title":"Min","type":"integer","width":11.5},{"name":"max","title":"Max","type":"integer","width":11.5}]
+["bolt",5,5]
+["bolt",5,5]
+["bolt",5,5]

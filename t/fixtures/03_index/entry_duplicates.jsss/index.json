@@ -1,0 +1,5 @@
+{"format":"JSSS","version":"0.1","worksheets":[
+  {"name":"Products","file":"products.jsonl"},
+  {"name":"Products","file":"other.jsonl"},
+  {"name":"Again","file":"products.jsonl"}
+]}

@@ -1,0 +1,5 @@
+exit: 1
+products.jsonl:1:A: error: 'heading' must be a positive integer
+products.jsonl:2:A: error: 'heading' must be a positive integer
+products.jsonl:3:A: error: 'heading' must be a positive integer
+products.jsonl:4:A: error: 'heading' must be a positive integer

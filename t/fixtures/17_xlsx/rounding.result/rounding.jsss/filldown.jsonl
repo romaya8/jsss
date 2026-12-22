@@ -1,0 +1,6 @@
+[{"heading":1,"name":"item","title":"Item","type":"string"},{"formula":"gross*5/6","name":"net","title":"Net","type":"integer"},{"name":"gross","title":"Gross","type":"integer"}]
+["item1",10,12]
+["item2",20,24]
+["item3",30,36]
+[null,null,null]
+[null,null,null]

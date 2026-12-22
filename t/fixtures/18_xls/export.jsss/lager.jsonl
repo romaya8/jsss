@@ -1,0 +1,4 @@
+[{"heading":2,"title":"Inventur 2026"}]
+[{"heading":1,"name":"sku","title":"SKU","type":"string"},{"name":"price","title":"Preis","type":"integer","scale":100,"unit":"EUR","display":"#,##0.00 [$€-407]"},{"name":"qty","type":"integer","description":"Stück"},{"name":"total","type":"integer","scale":100,"formula":"price*qty"},{"name":"rate","type":"integer","scale":10000,"display":"0.00%"},{"name":"day","type":"date"},{"name":"at","type":"time"},{"name":"seen","type":"timestamp","timezone":"Europe/Vienna"},{"name":"ok","type":"boolean"}]
+["0815",1999,3,5997,2535,"2026-12-07","13:40:05",1796650805,true]
+["A-1",150,2,{"formula":"price*qty-50","value":250},1000,null,null,null,false]

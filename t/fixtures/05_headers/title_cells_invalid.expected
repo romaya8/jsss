@@ -1,0 +1,5 @@
+exit: 1
+products.jsonl:1:A: error: 'title' must be a string
+products.jsonl:1:B: error: title cell must be null or an object
+products.jsonl:1:C: warning: unknown property "titel"
+products.jsonl:1:D: warning: unknown property "heading"

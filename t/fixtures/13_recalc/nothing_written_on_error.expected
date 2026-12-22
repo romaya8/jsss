@@ -1,0 +1,2 @@
+exit: 1
+products.jsonl:3:A: error: expected integer, found string

@@ -1,0 +1,6 @@
+[{"heading":1,"name":"a","type":"integer","minimum":0,"nullable":false},{"name":"b","type":"integer","formula":"a*2"},{"name":"c","type":"integer","formula":"b+1"},{"name":"d","type":"integer","formula":"a+0","maximum":10},{"name":"e","type":"integer","formula":"d+1"}]
+[1,2,3,1,2]
+["x",0,0,0,0]
+[-1,0,0,0,0]
+[null,0,0,0,0]
+[20,40,41,20,0]

@@ -1,0 +1,263 @@
+#!/usr/bin/env perl
+use strict;
+use warnings;
+use Spreadsheet::JSSS::CLI;
+
+# The CLI reads argument bytes and writes UTF-8 bytes, also when
+# PERL_UNICODE or -C has decoded @ARGV or set layers on the streams.
+binmode $_, ':raw' for \*STDOUT, \*STDERR;
+utf8::encode($_) for grep {utf8::is_utf8($_)} @ARGV;
+exit Spreadsheet::JSSS::CLI->run(argv => \@ARGV);
+__END__
+
+=encoding utf-8
+
+=head1 NAME
+
+jsss - validate, recalculate and convert JSON Spreadsheet (JSSS) workbooks
+
+=head1 SYNOPSIS
+
+    jsss validate [--strict] WORKBOOK [WORKSHEET]
+    jsss recalc [--strict] WORKBOOK [WORKSHEET]
+    jsss convert [--force] [--strict] SOURCE TARGET
+    jsss docdir
+    jsss help [COMMAND]
+    jsss --help
+    jsss --version
+
+=head1 DESCRIPTION
+
+C<jsss> works on JSSS workbooks: directories ending in C<.jsss> with an
+C<index.json> and one JSON Lines file per worksheet. The format is defined in
+F<specification.md> in the directory that C<jsss docdir> prints.
+
+Reading a workbook needs no tool: calculated columns store their results, so
+C<head>, C<grep> or C<jq> show every value. Use C<jsss> to check a workbook,
+to update calculated values after editing inputs, and to import or export
+spreadsheet files.
+
+C<jsss> never prompts, never writes during C<validate>, and never overwrites
+an existing conversion target without C<--force>.
+
+=head1 COMMANDS
+
+=head2 validate
+
+    jsss validate [--strict] WORKBOOK [WORKSHEET]
+
+Check the workbook against the specification and print one diagnostic per
+line on standard output. Nothing is printed for a valid workbook. The command
+never modifies files.
+
+With WORKSHEET, check C<index.json> and the worksheet with that C<name> in the
+index. The result covers that worksheet only, which is complete for it
+because formulas refer to the same row of the same worksheet.
+
+Stale calculated values are errors; run C<jsss recalc> to update them.
+Formula overrides are warnings. A WORKSHEET that the index does not contain
+is an error reported for C<index.json>.
+
+=over 4
+
+=item --strict
+
+Report formula overrides as errors.
+
+=back
+
+=head2 recalc
+
+    jsss recalc [--strict] WORKBOOK [WORKSHEET]
+
+Validate, then recalculate every calculated cell and override, and write the
+updated values. Diagnostics are printed as for C<validate>, except that stale
+values are updated instead of reported. Each changed worksheet is reported on
+standard error as C<FILE: N rows updated> (C<1 row updated> for one row).
+
+B<Nothing is written if validation finds any other error or an evaluation
+fails>, for example a division by zero. Only rows whose values change are
+rewritten, in canonical form; all other lines stay byte-identical. Each
+worksheet file is replaced atomically. A second run on an unchanged workbook
+writes nothing.
+
+With WORKSHEET, only that worksheet is recalculated.
+
+=over 4
+
+=item --strict
+
+Treat formula overrides as errors, so a workbook with overrides is not
+written.
+
+=back
+
+=head2 convert
+
+    jsss convert [--force] [--strict] SOURCE TARGET
+
+Convert between a JSSS workbook and a spreadsheet file, or pack and unpack a
+workbook archive. Formats are inferred from the names:
+
+    NAME          FORMAT                  SOURCE  TARGET
+    *.jsss        JSSS workbook directory yes     yes
+    *.jsss.zip    JSSS workbook archive   yes     yes
+    *.xlsx        Office Open XML         yes     yes
+    *.xls         Excel 97-2003           yes     yes
+    *.ods         OpenDocument            yes     no
+
+One of SOURCE and TARGET must be a JSSS workbook or archive. A JSSS source
+must validate without errors. Information the target cannot represent is
+reported as a warning with its location in the source, as
+C<FILE:WORKSHEET:CELL: warning: MESSAGE>. The conversion rules are described
+in F<conversion.md> in the directory that C<jsss docdir> prints.
+
+The target is written completely or not at all.
+
+=over 4
+
+=item --force
+
+Replace an existing TARGET. Without it, an existing TARGET is a usage error.
+An existing directory is only replaced if it is a JSSS workbook.
+
+=item --strict
+
+Treat any information loss as an error: report it with C<error:> in place of
+C<warning:> and write nothing.
+
+=back
+
+=head2 docdir
+
+    jsss docdir
+
+Print the documentation directory of the distribution: F<specification.md>
+(the format), F<conversion.md> (conversion rules), the development notes
+and the agent skill in F<skills/jsss/>. After install it is the C<docdir>
+of L<Sys::Path> with F<jsss> appended, for example F</usr/share/doc/jsss>;
+when the library is loaded from a source checkout, the absolute path of
+its F<docs/jsss>.
+
+=head2 help
+
+    jsss help [COMMAND]
+    jsss COMMAND --help
+
+Print this overview, or the description of one command with the exit
+statuses.
+
+=head1 OPTIONS
+
+=over 4
+
+=item -h, --help
+
+Print the synopsis, the commands and the exit statuses. After a command,
+print the description of that command and the exit statuses.
+
+=item --version
+
+Print C<jsss> and the version number.
+
+=back
+
+=head1 OUTPUT
+
+Diagnostics use the format
+
+    FILE[:LINE[:COLUMN]]: SEVERITY: MESSAGE
+
+FILE is C<index.json> or a worksheet file name, LINE the line (row) number,
+COLUMN the column letter, and SEVERITY C<error> or C<warning>. For example:
+
+    products.jsonl:42:C: error: expected integer, found string
+    products.jsonl:81:F: warning: formula override
+
+They are ordered by file (F<index.json>, the worksheets in index order, then
+unlisted files), then by line and column. Usage errors, I/O errors and
+the C<recalc> summary of updated rows go to standard error.
+
+Arguments, file names and output are UTF-8; an argument that is not valid
+UTF-8 is a usage error.
+
+=head1 EXIT STATUS
+
+=over 4
+
+=item C<0>
+
+Success. Warnings may have been reported.
+
+=item C<1>
+
+Validation errors, a failed recalculation, an information loss with
+C<convert --strict>, or a conversion source that is unreadable, an unsafe
+archive or beyond the resource limits of F<conversion.md> (see
+C<jsss docdir>). Nothing was written. A missing workbook or an unknown
+WORKSHEET is a validation error.
+
+=item C<2>
+
+Usage error: unknown command or option, wrong number of arguments, an
+argument that is not valid UTF-8, unsupported conversion, an existing
+conversion target without C<--force>, or with it, a target that is the source
+or a directory but not a JSSS workbook.
+
+=item C<3>
+
+I/O or internal error, such as an unreadable existing file or a failed
+write.
+
+=item C<129>, C<130>, C<143>
+
+C<convert> was interrupted by C<SIGHUP>, C<SIGINT> or C<SIGTERM>. Its
+temporary files were deleted.
+
+=back
+
+=head1 EXAMPLES
+
+Check a workbook, then a single worksheet:
+
+    jsss validate inventory.jsss
+    jsss validate inventory.jsss Products
+
+Update calculated values after editing prices, and review the result:
+
+    jsss recalc inventory.jsss
+    git diff inventory.jsss
+
+Import a spreadsheet, export it again, and pack a workbook for transport:
+
+    jsss convert inventory.xlsx inventory.jsss
+    jsss convert inventory.jsss inventory.xlsx
+    jsss convert inventory.jsss inventory.jsss.zip
+
+Use the exit status in scripts:
+
+    jsss validate inventory.jsss || exit 1
+
+=head1 SEE ALSO
+
+L<Spreadsheet::JSSS> for the Perl API.
+
+=head1 AUTHOR
+
+Romaya <romaya@jkelab.com>
+
+=head1 CONTRIBUTORS
+
+The following people contributed code, patches, bug reports, questions, and
+suggestions (in no particular order):
+
+    Jozef Kutej
+
+=head1 COPYRIGHT AND LICENSE
+
+This software is Copyright (c) 2026 by Romaya.
+
+This is free software, licensed under the MIT (X11) License. See the
+F<LICENSE> file of the distribution.
+
+=cut

@@ -1,0 +1,7 @@
+exit: 0
+pricelist.xls:Blades:: warning: visual formatting not converted
+pricelist.xls:Blades:F: warning: formula G4/1.2 rounded to 2 decimals
+exit: 0
+pricelist_xls.result/first.jsss:Blades:F: warning: column unit not exported
+pricelist_xls.result/first.jsss:Blades:G: warning: column unit not exported
+exit: 0

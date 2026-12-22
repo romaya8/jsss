@@ -1,0 +1,8 @@
+[{"heading":1,"name":"a","type":"integer"},{"name":"b","type":"integer"},{"name":"q","type":"integer","formula":"a/b"},{"name":"p","type":"integer","formula":"a/b*b"},{"name":"r","type":"integer","formula":"a/(b*b)"}]
+[5,2,3,5,1]
+[-5,2,-3,-5,-1]
+[1,4,0,1,0]
+[-1,4,0,-1,0]
+[10,4,3,10,1]
+[49999,20000,2,49999,0]
+[0,-2,0,0,0]

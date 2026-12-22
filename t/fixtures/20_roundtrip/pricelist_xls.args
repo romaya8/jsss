@@ -1,0 +1,11 @@
+convert
+pricelist.xls
+pricelist_xls.result/first.jsss
+
+convert
+pricelist_xls.result/first.jsss
+pricelist_xls.result/pricelist.xls
+
+convert
+pricelist_xls.result/pricelist.xls
+pricelist_xls.result/second.jsss

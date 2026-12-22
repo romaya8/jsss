@@ -1,0 +1,3 @@
+exit: 1
+index.json: error: worksheet entry 2: duplicate worksheet name "Products"
+index.json: error: worksheet entry 3: duplicate worksheet file "products.jsonl"

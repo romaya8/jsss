@@ -1,0 +1,8 @@
+exit: 1
+index.json: warning: unknown property "t\nindex.json: error: forged"
+index.json: error: worksheet entry 1: 'file' must be a plain file name ending in '.jsonl'
+index.json: warning: worksheet entry 2: unknown property "x\ny"
+b.jsonl:1:A: warning: unknown property "z\nz"
+b.jsonl:2:A: warning: unknown property "p\nq"
+b.jsonl:3:B: warning: formula override
+b.jsonl:3:B: warning: unknown property "k\nl" in formula override

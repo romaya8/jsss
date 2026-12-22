@@ -1,0 +1,3 @@
+exit: 1
+products.jsonl:1:B: error: duplicate column name "a"
+products.jsonl:2:C: error: stale value 0, expected 2

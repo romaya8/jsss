@@ -1,0 +1,2 @@
+exit: 1
+wrong_name: error: workbook name does not end in '.jsss'

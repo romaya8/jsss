@@ -1,0 +1,28 @@
+exit: 1
+products.jsonl:3:A: error: expected string, found number
+products.jsonl:3:B: error: expected integer, found string
+products.jsonl:3:C: error: expected number, found string
+products.jsonl:3:D: error: expected boolean, found string
+products.jsonl:3:E: error: expected date, found number
+products.jsonl:3:F: error: invalid time "14:30"
+products.jsonl:3:G: error: 1.5 is not written as an integer
+products.jsonl:4:A: error: expected string, found boolean
+products.jsonl:4:B: error: 1.0 is not written as an integer
+products.jsonl:4:C: error: expected number, found boolean
+products.jsonl:4:D: error: expected boolean, found number
+products.jsonl:4:E: error: invalid date "2026-02-29"
+products.jsonl:4:F: error: invalid time "24:00:00"
+products.jsonl:4:G: error: expected timestamp, found string
+products.jsonl:5:B: error: 5e0 is not written as an integer
+products.jsonl:6:B: error: -0 is not written as an integer
+products.jsonl:6:E: error: invalid date "0000-01-01"
+products.jsonl:6:F: error: invalid time "23:60:00"
+products.jsonl:7:F: error: invalid time "1:00:00"
+products.jsonl:7:G: error: 9007199254740992 is outside the integer range
+products.jsonl:8:B: error: 9007199254740993 is outside the integer range
+products.jsonl:8:E: error: invalid date "2026-13-01"
+products.jsonl:8:F: error: invalid time "12:00:00.5"
+products.jsonl:9:B: error: -9007199254740992 is outside the integer range
+products.jsonl:9:E: error: invalid date "2026-04-31"
+products.jsonl:10:E: error: invalid date "2026-12-0\n"
+products.jsonl:10:F: error: invalid time "0\n"

@@ -1,0 +1,8 @@
+[{"heading":1,"name":"title","type":"string"},{"name":"gross","type":"integer","scale":100},{"name":"net","type":"integer","scale":100,"formula":"gross*5/6"},{"name":"twice","type":"integer","formula":"net*2"},{"name":"seven","type":"integer","formula":"7"},{"name":"must","type":"integer","nullable":false,"formula":"gross"}]
+["Blades",null,null,null,7,null]
+["Mars",1500,1250,2500,7,1500]
+["Stale zero",null,0,0,7,null]
+["Stale null",1500,null,2500,7,1500]
+["Override empty",null,{"formula":"gross+1","value":null},null,7,null]
+["Override stale",null,{"formula":"gross+1","value":1},null,7,null]
+[]

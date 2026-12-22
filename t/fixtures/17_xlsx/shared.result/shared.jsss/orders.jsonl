@@ -1,0 +1,4 @@
+[{"display":"0.0","heading":1,"name":"weight","scale":10,"title":"Weight","type":"integer"},{"name":"count","title":"Count","type":"integer"},{"display":"0.0","formula":"weight*count","name":"total","scale":10,"title":"Total","type":"integer"},{"name":"paid","title":"Paid","type":"boolean"},{"name":"ratio","title":"Ratio","type":"number"},{"display":"mm-dd-yy","name":"day","title":"Day","type":"date"}]
+[15,2,30,true,null,"1904-01-01"]
+[25,4,100,false,0.25,"1904-01-02"]
+[5,8,40,null,null,null]

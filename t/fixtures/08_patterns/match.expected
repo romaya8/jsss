@@ -1,0 +1,4 @@
+exit: 1
+products.jsonl:3:A: error: value "bat-0001" does not match pattern "^[A-Z]{3}-[0-9]{4}$"
+products.jsonl:3:B: error: value "xyz" does not match pattern "b"
+products.jsonl:4:A: error: value "BAT-00012" does not match pattern "^[A-Z]{3}-[0-9]{4}$"

@@ -1,0 +1,2 @@
+exit: 1
+index.json: error: invalid JSON at character 34: expected a member name

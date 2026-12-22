@@ -1,0 +1,26 @@
+== Lager
+A1 t=s format=General f= v=Inventur 2026
+A2 t=s format=General f= v=SKU
+B2 t=s format=General f= v=Preis
+C2 t=s format=General f= v=qty
+D2 t=s format=General f= v=total
+E2 t=s format=General f= v=rate
+F2 t=s format=General f= v=day
+G2 t=s format=General f= v=at
+H2 t=s format=General f= v=seen
+I2 t=s format=General f= v=ok
+A3 t=s format=General f= v=0815
+B3 t=n format=#,##0.00 [$€-407] f= v=19.99
+C3 t=n format=General f= v=3
+D3 t=n format=0.00 f=ROUND(B3*100*C3,0)/100 v=59.97
+E3 t=n format=0.00% f= v=0.2535
+F3 t=n format=yyyy-mm-dd f= v=46363
+G3 t=n format=hh:mm:ss f= v=0.569502314814815
+H3 t=n format=yyyy-mm-dd hh:mm:ss f= v=46363.6111689815
+I3 t=b format=General f= v=1
+A4 t=s format=General f= v=A-1
+B4 t=n format=#,##0.00 [$€-407] f= v=1.5
+C4 t=n format=General f= v=2
+D4 t=n format=0.00 f=ROUND(B4*100*C4-50,0)/100 v=2.5
+E4 t=n format=0.00% f= v=0.1
+I4 t=b format=General f= v=0

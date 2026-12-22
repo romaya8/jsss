@@ -1,0 +1,8 @@
+[{"heading":2,"title":"Article"},null,{"title":"Amounts"}]
+[{"heading":1,"name":"product","type":"string"},{"name":"price","type":"integer"},{"name":"quantity","type":"integer"},{"name":"note","type":"string"},{"name":"net","type":"integer","formula":"price*quantity"}]
+["Battery", 12999, 2, null, 25998]
+["Charger",7999,3,null,23997]
+[]
+["Cable",1250,4,null,5000]
+["Plug",100,1,"caféé /",100]
+["Lamp",300,1,null,300]

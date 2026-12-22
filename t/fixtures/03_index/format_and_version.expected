@@ -1,0 +1,3 @@
+exit: 1
+index.json: error: 'format' must be "JSSS"
+index.json: error: 'version' must be a string "MAJOR.MINOR"

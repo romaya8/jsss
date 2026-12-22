@@ -1,0 +1,6 @@
+exit: 0
+inventory.jsss:Inventory:B: warning: column unit not exported
+inventory.jsss:Inventory:D: warning: column unit not exported
+inventory.jsss:Inventory:I: warning: time zone UTC not stored
+exit: 0
+xls.result/inventory.xls:Inventory:E3: warning: formula C3*3 kept as override

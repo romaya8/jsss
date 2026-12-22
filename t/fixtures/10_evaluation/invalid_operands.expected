@@ -1,0 +1,5 @@
+exit: 1
+products.jsonl:3:A: error: expected integer, found string
+products.jsonl:4:A: error: value -1 below minimum 0
+products.jsonl:5:A: error: empty cell in a non-nullable column
+products.jsonl:6:D: error: result value 20 above maximum 10

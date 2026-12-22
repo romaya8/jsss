@@ -1,0 +1,2 @@
+[{"heading":1,"name":"a","type":"integer"},{"name":"a","type":"string"},{"name":"b","type":"integer","formula":"a*2"}]
+[1,null,0]

@@ -1,0 +1,2 @@
+[{"heading":1,"name":"product","type":"string"},{"name":"listed","type":"date"},{"name":"ok","type":"boolean"},{"name":"seen","type":"timestamp"},{"name":"ratio","type":"number"},{"name":"a","type":"integer","formula":"nett+1"},{"name":"b","type":"integer","formula":"product*2"},{"name":"c","type":"integer","formula":"listed+ok"},{"name":"d","type":"integer","formula":"seen+ratio*2"}]
+["x","2026-12-04",true,10,0.5,null,null,null,11]

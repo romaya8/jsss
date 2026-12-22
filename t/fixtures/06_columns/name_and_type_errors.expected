@@ -1,0 +1,9 @@
+exit: 1
+products.jsonl:1:A: error: column definition without name
+products.jsonl:1:B: error: invalid column name "Price"
+products.jsonl:1:D: error: duplicate column name "a"
+products.jsonl:1:E: error: column definition without type
+products.jsonl:1:F: error: unknown type "decimal"
+products.jsonl:1:G: error: unknown type 5
+products.jsonl:1:H: error: column definition is not an object
+products.jsonl:1:I: error: column definition is not an object

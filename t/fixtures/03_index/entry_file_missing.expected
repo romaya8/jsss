@@ -1,0 +1,2 @@
+exit: 1
+index.json: error: worksheet entry 2: worksheet file "gone.jsonl" does not exist

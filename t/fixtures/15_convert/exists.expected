@@ -1,0 +1,33 @@
+exit: 2
+stderr:
+jsss convert: exists.result/out.jsss exists; use --force to replace it
+  convert:
+        jsss convert [--force] [--strict] SOURCE TARGET
+
+    Convert between a JSSS workbook and a spreadsheet file, or pack and
+    unpack a workbook archive. Formats are inferred from the names:
+
+        NAME          FORMAT                  SOURCE  TARGET
+        *.jsss        JSSS workbook directory yes     yes
+        *.jsss.zip    JSSS workbook archive   yes     yes
+        *.xlsx        Office Open XML         yes     yes
+        *.xls         Excel 97-2003           yes     yes
+        *.ods         OpenDocument            yes     no
+
+    One of SOURCE and TARGET must be a JSSS workbook or archive. A JSSS
+    source must validate without errors. Information the target cannot
+    represent is reported as a warning with its location in the source, as
+    "FILE:WORKSHEET:CELL: warning: MESSAGE". The conversion rules are
+    described in conversion.md in the directory that "jsss docdir" prints.
+
+    The target is written completely or not at all.
+
+    --force
+        Replace an existing TARGET. Without it, an existing TARGET is a
+        usage error. An existing directory is only replaced if it is a JSSS
+        workbook.
+
+    --strict
+        Treat any information loss as an error: report it with "error:" in
+        place of "warning:" and write nothing.
+

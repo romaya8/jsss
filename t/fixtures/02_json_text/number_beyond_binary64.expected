@@ -1,0 +1,3 @@
+exit: 1
+products.jsonl:1: error: invalid JSON at character 2: number 1e400 is out of range
+products.jsonl:2: error: invalid JSON at character 2: number -1e400 is out of range

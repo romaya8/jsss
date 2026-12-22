@@ -1,0 +1,4 @@
+exit: 1
+products.jsonl:2:C: error: more cells than columns
+products.jsonl:6:A: error: cell is an array
+products.jsonl:6:B: error: cell is an object

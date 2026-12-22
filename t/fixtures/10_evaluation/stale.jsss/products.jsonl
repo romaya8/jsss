@@ -1,0 +1,8 @@
+[{"heading":1,"name":"price","type":"integer"},{"name":"quantity","type":"integer"},{"name":"net","type":"integer","formula":"price*quantity"},{"name":"gross","type":"integer","formula":"net+net*200/1000"}]
+[100,2,200,240]
+[100,2,201,240]
+[100,2,null,240]
+[100,2,"200",240]
+[100,2,200.0,240]
+[100,2,true,241]
+[100,2]

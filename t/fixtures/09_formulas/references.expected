@@ -1,0 +1,4 @@
+exit: 1
+products.jsonl:1:F: error: formula refers to unknown column 'nett'
+products.jsonl:1:G: error: formula refers to column 'product' of type string
+products.jsonl:1:H: error: formula refers to column 'listed' of type date

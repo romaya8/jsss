@@ -1,0 +1,8 @@
+exit: 1
+products.jsonl:1:A: error: invalid 'minimum': 1.5 is not written as an integer
+products.jsonl:1:A: error: invalid 'maximum': expected integer, found string
+products.jsonl:1:B: error: 'minimum' 10 is greater than 'maximum' 5
+products.jsonl:1:C: error: 'enum' must not be empty
+products.jsonl:1:D: error: 'enum' must be an array
+products.jsonl:1:E: error: invalid 'enum' value: expected integer, found string
+products.jsonl:1:G: error: invalid 'minimum': 9007199254740992 is outside the integer range

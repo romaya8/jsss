@@ -1,0 +1,5 @@
+exit: 1
+products.jsonl:1: error: line is not a JSON array
+products.jsonl:2: error: line is not a JSON array
+products.jsonl:3: error: line is not a JSON array
+products.jsonl:4: error: line is not a JSON array

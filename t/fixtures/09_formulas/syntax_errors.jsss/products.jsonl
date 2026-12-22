@@ -1,0 +1,2 @@
+[{"heading":1,"name":"price","type":"integer"},{"name":"a","type":"integer","formula":"price*0.15"},{"name":"b","type":"integer","formula":"sum(price)"},{"name":"c","type":"integer","formula":"price+"},{"name":"d","type":"integer","formula":"B2"},{"name":"e","type":"integer","formula":"price*9007199254740992"},{"name":"f","type":"integer","formula":"a+1"}]
+[100,"x",null,null,null,null,null]

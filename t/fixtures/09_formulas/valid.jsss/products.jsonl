@@ -1,0 +1,3 @@
+[{"heading":1,"name":"total","type":"integer","formula":"net*2"},{"name":"price","type":"integer"},{"name":"quantity","type":"integer"},{"name":"net","type":"integer","formula":"price*quantity"}]
+[50,5,5,25]
+[0,7,0,0]

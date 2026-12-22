@@ -1,0 +1,8 @@
+exit: 1
+features.xlsx:Report:: error: chart not converted
+features.xlsx:Report:: error: conditional formatting not converted
+features.xlsx:Report:: error: data validation not converted
+features.xlsx:Report:: error: visual formatting not converted
+features.xlsx:Report:A2: error: comment not converted
+features.xlsx:Report:A6: error: merged cells A6:B6 not converted, value kept
+features.xlsx:Report:C3: error: formula SUM(B2:B3) not supported, value kept

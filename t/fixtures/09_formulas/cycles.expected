@@ -1,0 +1,4 @@
+exit: 1
+products.jsonl:1:A: error: formula cycle through column a
+products.jsonl:1:B: error: formula cycle through column b
+products.jsonl:1:C: error: formula cycle through column c

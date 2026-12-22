@@ -1,0 +1,7 @@
+exit: 1
+products.jsonl:3:A: error: value 12 below minimum 100
+products.jsonl:3:B: error: value 50 is not in enum
+products.jsonl:3:C: error: value 0.25 is not in enum
+products.jsonl:3:D: error: value "a" is not in enum
+products.jsonl:3:E: error: value -1 below minimum 0
+products.jsonl:4:A: error: value 1001 above maximum 1000

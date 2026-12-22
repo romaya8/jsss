@@ -1,0 +1,4 @@
+exit: 1
+index.json: warning: unknown property "titel"
+index.json: error: 'title' must be a string
+index.json: error: 'description' must be a string

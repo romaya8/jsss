@@ -1,0 +1,4 @@
+exit: 0
+shared.ods:Orders:E3: warning: formula Rates!A1 not supported, value kept
+shared.ods:Orders:F2: warning: error value #VALUE! imported as null
+shared.ods:Orders:F2: warning: formula A2/0 not supported, value kept

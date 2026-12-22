@@ -1,0 +1,12 @@
+exit: 1
+index.json: error: worksheet entry 1 is not an object
+index.json: error: worksheet entry 2: missing 'name'
+index.json: error: worksheet entry 3: 'name' must be a non-empty string
+index.json: error: worksheet entry 4: missing 'file'
+index.json: error: worksheet entry 5: 'file' must be a plain file name ending in '.jsonl'
+index.json: error: worksheet entry 6: 'file' must be a plain file name ending in '.jsonl'
+index.json: error: worksheet entry 7: 'file' must be a plain file name ending in '.jsonl'
+index.json: error: worksheet entry 8: 'file' must be a plain file name ending in '.jsonl'
+index.json: error: worksheet entry 9: 'file' must be a plain file name ending in '.jsonl'
+index.json: warning: worksheet entry 10: unknown property "descripton"
+index.json: error: worksheet entry 10: 'description' must be a string

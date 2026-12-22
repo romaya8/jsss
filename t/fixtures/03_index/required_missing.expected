@@ -1,0 +1,4 @@
+exit: 1
+index.json: error: missing 'format'
+index.json: error: missing 'version'
+index.json: error: missing 'worksheets'

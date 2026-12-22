@@ -1,0 +1,5 @@
+[{"heading":1,"name":"title","type":"string"},{"name":"gross","type":"integer","scale":100},{"name":"net","type":"integer","scale":100,"formula":"gross*5/6"}]
+["Blades"]
+["Stale zero",null,null]
+["Mars",1500,1250]
+["Override",null,{"formula":"gross+1","value":null}]

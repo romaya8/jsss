@@ -1,0 +1,6 @@
+[{"heading":1,"name":"a","type":"string","nullable":false},{"name":"b","type":"integer","nullable":false}]
+["x",1]
+[null,1]
+["x"]
+[]
+[null,null]

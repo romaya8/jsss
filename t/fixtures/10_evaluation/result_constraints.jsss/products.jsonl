@@ -1,0 +1,5 @@
+[{"heading":1,"name":"a","type":"integer"},{"name":"b","type":"integer","formula":"a*2","enum":[2,4],"unique":true}]
+[1,2]
+[2,4]
+[1,2]
+[3,6]

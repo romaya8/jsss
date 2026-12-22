@@ -1,0 +1,6 @@
+exit: 1
+products.jsonl:1: error: invalid JSON at character 4: expected a value
+products.jsonl:2: error: invalid JSON at character 2: expected a value
+products.jsonl:3: error: invalid JSON at character 6: expected ',' or ']'
+products.jsonl:4: error: invalid JSON at character 5: unexpected data after the value
+products.jsonl:5: error: invalid JSON at character 2: expected a value

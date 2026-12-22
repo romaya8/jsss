@@ -1,0 +1,17 @@
+/blib
+/pm_to_blib
+/META.yml
+/META.json
+/MYMETA.yml
+/MYMETA.json
+/Build
+/MANIFEST.bak
+/_build
+/*.tar.gz
+/cover_db
+/tmp/
+/Spreadsheet-JSSS-*
+/.tracker.json
+/TODO*.md
+/TODO-phases/
+/docs/todo/

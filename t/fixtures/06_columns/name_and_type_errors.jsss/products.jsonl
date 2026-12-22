@@ -1,0 +1,2 @@
+[{"heading":1,"type":"string"},{"name":"Price","type":"integer"},{"name":"a","type":"integer"},{"name":"a","type":"string"},{"name":"b"},{"name":"c","type":"decimal"},{"name":"d","type":5},"not an object",null]
+["x",1,2,"y",null,null,null,null,null]

@@ -1,0 +1,28 @@
+== Inventory
+A1 t=s format=General f= v=SKU
+B1 t=s format=General f= v=Price
+C1 t=s format=General f= v=Qty
+D1 t=s format=General f= v=Total
+E1 t=s format=General f= v=Pieces
+F1 t=s format=General f= v=Rate
+G1 t=s format=General f= v=Day
+H1 t=s format=General f= v=At
+I1 t=s format=General f= v=Seen
+J1 t=s format=General f= v=OK
+A2 t=s format=General f= v=0815
+B2 t=n format=#,##0.00 [$€-407] f= v=19.99
+C2 t=n format=General f= v=3
+D2 t=n format=#,##0.00 [$€-407] f=ROUND(B2*100*C2,0)/100 v=59.97
+E2 t=n format=General f=C2*2 v=6
+F2 t=n format=0.00% f= v=0.2535
+G2 t=n format=yyyy-mm-dd f= v=46363
+H2 t=n format=hh:mm:ss f= v=0.569502314814815
+I2 t=n format=yyyy-mm-dd hh:mm:ss f= v=46363.5695023148
+J2 t=b format=General f= v=1
+A3 t=s format=General f= v=A-1
+B3 t=n format=#,##0.00 [$€-407] f= v=1.5
+C3 t=n format=General f= v=2
+D3 t=n format=#,##0.00 [$€-407] f=ROUND(B3*100*C3,0)/100 v=3
+E3 t=n format=General f=C3*3 v=6
+F3 t=n format=0.00% f= v=0.1
+J3 t=b format=General f= v=0

@@ -1,0 +1,6 @@
+exit: 0
+exit: 0
+roundtrip.result/types.jsss:Prüfung:B: warning: column unit not exported
+roundtrip.result/types.jsss:Prüfung:D: warning: column unit not exported
+roundtrip.result/types.jsss:Prüfung:G: warning: time zone UTC not stored
+exit: 0

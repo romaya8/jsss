@@ -1,0 +1,2 @@
+[{"heading":1,"name":"a","type":"string","width":22.3},{"name":"b","type":"integer","width":255},{"name":"c","type":"string","width":0},{"name":"d","type":"string","width":255.1},{"name":"e","type":"string","width":"wide"},{"name":"f","type":"string","width":-1}]
+["x",1]

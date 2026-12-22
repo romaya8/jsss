@@ -1,0 +1,28 @@
+== Inventory
+A1 kind=PackedIdx format=General v=SKU
+B1 kind=PackedIdx format=General v=Price
+C1 kind=PackedIdx format=General v=Qty
+D1 kind=PackedIdx format=General v=Total
+E1 kind=PackedIdx format=General v=Pieces
+F1 kind=PackedIdx format=General v=Rate
+G1 kind=PackedIdx format=General v=Day
+H1 kind=PackedIdx format=General v=At
+I1 kind=PackedIdx format=General v=Seen
+J1 kind=PackedIdx format=General v=OK
+A2 kind=PackedIdx format=General v=0815
+B2 kind=Number format=#,##0.00 [$€-407] v=19.99
+C2 kind=Number format=General v=3
+D2 kind=Formula Number format=#,##0.00 [$€-407] v=59.97
+E2 kind=Formula Number format=General v=6
+F2 kind=Number format=0.00% v=0.2535
+G2 kind=Number format=yyyy-mm-dd v=46363
+H2 kind=Number format=hh:mm:ss v=0.569502314814815
+I2 kind=Number format=yyyy-mm-dd hh:mm:ss v=46363.5695023148
+J2 kind=BoolError format=General v=TRUE
+A3 kind=PackedIdx format=General v=A-1
+B3 kind=Number format=#,##0.00 [$€-407] v=1.5
+C3 kind=Number format=General v=2
+D3 kind=Formula Number format=#,##0.00 [$€-407] v=3
+E3 kind=Formula Number format=General v=6
+F3 kind=Number format=0.00% v=0.1
+J3 kind=BoolError format=General v=FALSE

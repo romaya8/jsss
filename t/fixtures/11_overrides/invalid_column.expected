@@ -1,0 +1,3 @@
+exit: 1
+products.jsonl:1:B: error: unknown type "intger"
+products.jsonl:2:B: warning: formula override

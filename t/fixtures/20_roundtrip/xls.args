@@ -1,0 +1,7 @@
+convert
+inventory.jsss
+xls.result/inventory.xls
+
+convert
+xls.result/inventory.xls
+xls.result/inventory.jsss

@@ -1,0 +1,13 @@
+{"format":"JSSS","version":"0.1","worksheets":[
+  "products.jsonl",
+  {"file":"a.jsonl"},
+  {"name":"","file":"b.jsonl"},
+  {"name":"C"},
+  {"name":"D","file":"d.json"},
+  {"name":"E","file":"sub/e.jsonl"},
+  {"name":"F","file":"..\\f.jsonl"},
+  {"name":"G","file":".g.jsonl"},
+  {"name":"H","file":7},
+  {"name":"I","file":"i.jsonl","description":3,"descripton":"typo","x-note":"ok"},
+  {"name":"Products","file":"products.jsonl"}
+]}

@@ -1,0 +1,26 @@
+== Lager
+A1 kind=PackedIdx format=General v=Inventur 2026
+A2 kind=PackedIdx format=General v=SKU
+B2 kind=PackedIdx format=General v=Preis
+C2 kind=PackedIdx format=General v=qty
+D2 kind=PackedIdx format=General v=total
+E2 kind=PackedIdx format=General v=rate
+F2 kind=PackedIdx format=General v=day
+G2 kind=PackedIdx format=General v=at
+H2 kind=PackedIdx format=General v=seen
+I2 kind=PackedIdx format=General v=ok
+A3 kind=PackedIdx format=General v=0815
+B3 kind=Number format=#,##0.00 [$€-407] v=19.99
+C3 kind=Number format=General v=3
+D3 kind=Formula Number format=0.00 v=59.97
+E3 kind=Number format=0.00% v=0.2535
+F3 kind=Number format=yyyy-mm-dd v=46363
+G3 kind=Number format=hh:mm:ss v=0.569502314814815
+H3 kind=Number format=yyyy-mm-dd hh:mm:ss v=46363.6111689815
+I3 kind=BoolError format=General v=TRUE
+A4 kind=PackedIdx format=General v=A-1
+B4 kind=Number format=#,##0.00 [$€-407] v=1.5
+C4 kind=Number format=General v=2
+D4 kind=Formula Number format=0.00 v=2.5
+E4 kind=Number format=0.00% v=0.1
+I4 kind=BoolError format=General v=FALSE

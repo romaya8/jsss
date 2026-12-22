@@ -1,0 +1,6 @@
+exit: 1
+products.jsonl:1:B: error: syntax error: unexpected character "." at position 8
+products.jsonl:1:C: error: syntax error: unexpected '('
+products.jsonl:1:D: error: syntax error: unexpected end of formula
+products.jsonl:1:E: error: syntax error: unexpected character "B" at position 1
+products.jsonl:1:F: error: literal 9007199254740992 is outside the integer range

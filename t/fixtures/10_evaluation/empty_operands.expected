@@ -1,0 +1,11 @@
+exit: 1
+s.jsonl:2:F: error: empty result in a non-nullable column
+s.jsonl:4:C: error: stale value 0, expected null
+s.jsonl:4:D: error: stale value 0, expected null
+s.jsonl:4:F: error: empty result in a non-nullable column
+s.jsonl:5:C: error: stale value null, expected 1250
+s.jsonl:6:C: warning: formula override
+s.jsonl:6:F: error: empty result in a non-nullable column
+s.jsonl:7:C: warning: formula override
+s.jsonl:7:C: error: stale value 1, expected null
+s.jsonl:7:F: error: empty result in a non-nullable column

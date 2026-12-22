@@ -1,0 +1,2 @@
+exit: 0
+products.jsonl:1:A: warning: unknown property "nulable"

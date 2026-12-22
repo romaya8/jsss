@@ -1,0 +1,5 @@
+exit: 1
+products.jsonl:3:A: error: empty cell in a non-nullable column
+products.jsonl:4:B: error: empty cell in a non-nullable column
+products.jsonl:6:A: error: empty cell in a non-nullable column
+products.jsonl:6:B: error: empty cell in a non-nullable column

@@ -1,0 +1,4 @@
+exit: 0
+types.xls:Prüfung:J: warning: formulas not available in XLS, values kept
+types.xls:Prüfung:J3: warning: error value #DIV/0! imported as null
+types.xls:Prüfung:J3: warning: formula 1/0 not supported, value kept

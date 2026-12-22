@@ -1,0 +1,12 @@
+exit: 1
+s.jsonl:2:C: error: stale value null, expected 0
+s.jsonl:2:D: error: stale value null, expected 0
+s.jsonl:2:F: error: stale value null, expected 0
+s.jsonl:4:F: error: stale value null, expected 0
+s.jsonl:5:C: error: stale value null, expected 1250
+s.jsonl:6:C: warning: formula override
+s.jsonl:6:D: error: stale value null, expected 2
+s.jsonl:6:F: error: stale value null, expected 0
+s.jsonl:7:C: warning: formula override
+s.jsonl:7:D: error: stale value null, expected 2
+s.jsonl:7:F: error: stale value null, expected 0

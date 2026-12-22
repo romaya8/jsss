@@ -1,0 +1,2 @@
+exit: 1
+products.jsonl:2: error: missing line feed at the end of the file

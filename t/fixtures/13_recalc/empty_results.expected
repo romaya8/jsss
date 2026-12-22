@@ -1,0 +1,4 @@
+exit: 0
+s.jsonl:5:C: warning: formula override
+stderr:
+s.jsonl: 2 rows updated

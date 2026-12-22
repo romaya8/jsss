@@ -1,0 +1,4 @@
+[{"heading":1,"name":"a","type":"integer"},{"name":"b","type":"integer"},{"name":"r","type":"number"},{"name":"q","type":"integer","formula":"a/b"},{"name":"s","type":"integer","formula":"q+1"},{"name":"x","type":"integer","formula":"(a+a)-a"},{"name":"y","type":"integer","formula":"r+0"}]
+[1,0,null,0,1,1,0]
+[9007199254740991,1,null,9007199254740991,0,0,0]
+[1,1,1e300,1,2,1,0]

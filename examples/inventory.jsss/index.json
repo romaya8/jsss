@@ -1,0 +1,8 @@
+{
+  "format": "JSSS",
+  "version": "0.2",
+  "title": "Product inventory",
+  "worksheets": [
+    {"name": "Products", "file": "products.jsonl", "description": "Articles with stock and prices."}
+  ]
+}

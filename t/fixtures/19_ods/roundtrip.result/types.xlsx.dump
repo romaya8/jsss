@@ -1,0 +1,30 @@
+== Prüfung
+col A:J width=11.5703125
+A1 t=s format=General f= v=SKU
+B1 t=s format=General f= v=Price
+C1 t=s format=General f= v=Qty
+D1 t=s format=General f= v=Total
+E1 t=s format=General f= v=Rate
+F1 t=s format=General f= v=Day
+G1 t=s format=General f= v=When
+H1 t=s format=General f= v=At
+I1 t=s format=General f= v=Flag
+J1 t=s format=General f= v=Note
+A2 t=s format=General f= v=0815
+B2 t=n format=#,##0.00 [$€] f= v=19.99
+C2 t=n format=General f= v=3
+D2 t=n format=#,##0.00 [$€] f=ROUND(B2*100*C2,0)/100 v=59.97
+E2 t=n format=0.00% f= v=0.2535
+F2 t=n format=yyyy-mm-dd f= v=46363
+G2 t=n format=dd.mm.yyyy hh:mm:ss f= v=46363.5695023148
+H2 t=n format=hh:mm:ss f= v=0.569502314814815
+I2 t=b format=General f= v=1
+J2 t=s format=General f= v=two  spaces
+second line
+A3 t=s format=General f= v=Bürste
+B3 t=n format=#,##0.00 [$€] f= v=1.5
+C3 t=n format=General f= v=2
+D3 t=n format=#,##0.00 [$€] f=ROUND(B3*100*C3,0)/100 v=3
+E3 t=n format=0.00% f= v=0.1
+I3 t=b format=General f= v=0
+== Empty

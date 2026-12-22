@@ -1,0 +1,47 @@
+== Blades
+col A:A width=22.29
+col B:B width=21.57
+col C:C width=16.14
+col D:D width=26.86
+col E:E width=11.57
+col F:F width=11.57
+col G:G width=11.57
+A1 kind=PackedIdx format=General v=Product #
+B1 kind=PackedIdx format=General v=Description
+C1 kind=PackedIdx format=General v=Type
+D1 kind=PackedIdx format=General v=Available
+Sizes
+F1 kind=PackedIdx format=General v=SRP (excl. 20% VAT)
+G1 kind=PackedIdx format=General v=SRP (incl VAT)
+A3 kind=PackedIdx format=General v=BLADES
+A4 kind=PackedIdx format=General v=Bl,Mars
+B4 kind=PackedIdx format=General v=Mars
+C4 kind=PackedIdx format=General v=Blade
+D4 kind=PackedIdx format=@ v=7 1/4"-12"
+F4 kind=Formula Number format=[$€-2]\ #,##0.00 v=12.5
+G4 kind=Number format=[$€-C07]\ #,##0.00 v=15
+A5 kind=PackedIdx format=General v=Bl,Pluto
+B5 kind=PackedIdx format=General v=Pluto (lightweight)
+C5 kind=PackedIdx format=General v=Blade
+D5 kind=PackedIdx format=@ v=8“-12“
+F5 kind=Formula Number format=[$€-2]\ #,##0.00 v=16.67
+G5 kind=Number format=[$€-C07]\ #,##0.00 v=20
+A6 kind=PackedIdx format=General v=Bl,Infinity
+B6 kind=PackedIdx format=General v=Infinity
+C6 kind=PackedIdx format=General v=Blade
+D6 kind=PackedIdx format=@ v=8"-12"
+F6 kind=Formula Number format=[$€-2]\ #,##0.00 v=20.83
+G6 kind=Number format=[$€-C07]\ #,##0.00 v=25
+A8 kind=PackedIdx format=General v=2nd BLADES
+A9 kind=PackedIdx format=General v=Bl,Alpha
+B9 kind=PackedIdx format=General v=Alpha
+C9 kind=PackedIdx format=General v=Blade
+D9 kind=PackedIdx format=@ v=7 ¾"-12” (¼" increments)
+F9 kind=Formula Number format=[$€-2]\ #,##0.00 v=25
+G9 kind=Number format=[$€-C07]\ #,##0.00 v=30
+A10 kind=PackedIdx format=General v=Bl,Beta
+B10 kind=PackedIdx format=General v=Beta
+C10 kind=PackedIdx format=General v=Blade
+D10 kind=PackedIdx format=@ v=6 1/4"-13" (1/4" increments)
+F10 kind=Formula Number format=[$€-2]\ #,##0.00 v=29.17
+G10 kind=Number format=[$€-C07]\ #,##0.00 v=35

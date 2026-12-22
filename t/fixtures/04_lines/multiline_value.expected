@@ -1,0 +1,3 @@
+exit: 1
+products.jsonl:1: error: invalid JSON at character 12: unexpected end of text
+products.jsonl:2: error: invalid JSON at character 10: unexpected data after the value

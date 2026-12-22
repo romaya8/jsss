@@ -1,0 +1,1 @@
+[{"heading":1,"name":"a","type":"string","scale":100,"unit":"EUR","minimum":1},{"name":"b","type":"boolean","enum":[true]},{"name":"c","type":"number","formula":"a"},{"name":"d","type":"date","timezone":"UTC"},{"name":"e","type":"integer","pattern":"^1$"}]

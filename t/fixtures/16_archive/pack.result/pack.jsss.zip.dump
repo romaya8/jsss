@@ -1,0 +1,10 @@
+== pack.jsss/
+== pack.jsss/index.json
+{"format":"JSSS","version":"0.1","worksheets":[{"name":"Products","file":"products.jsonl"}]}
+== pack.jsss/notes/
+== pack.jsss/notes/README.md
+Notes
+== pack.jsss/products.jsonl
+[{"heading":2,"title":"Stock"}]
+[{"heading":1,"name":"product","type":"string","x-shelf":"B"}]
+[ "Battery" ]

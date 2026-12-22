@@ -1,0 +1,10 @@
+exit: 1
+index.json: warning: unknown property "titel"
+z.jsonl:2:AA: error: expected integer, found string
+z.jsonl:2:AB: error: more cells than columns
+z.jsonl:3:Z: error: expected integer, found string
+z.jsonl:3:AA: error: expected integer, found string
+z.jsonl:4:A: error: expected integer, found string
+a.jsonl:2: error: invalid JSON at character 4: unexpected end of text
+a_unlisted.jsonl: warning: worksheet file not listed in index.json
+b.jsonl: warning: worksheet file not listed in index.json

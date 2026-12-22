@@ -1,0 +1,4 @@
+[{"heading":1,"name":"item","title":"Item","type":"string"},{"display":"0.00","name":"avg","title":"Avg","type":"number"},{"name":"a","title":"A","type":"integer"},{"name":"b","title":"B","type":"integer"}]
+["item1",0.5,1,2]
+["item2",0.833333333333333,2,3]
+["item3",1.16666666666667,3,4]

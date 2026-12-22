@@ -1,0 +1,5 @@
+exit: 1
+s.jsonl:1:C: error: 'width' must be a number greater than 0 and at most 255
+s.jsonl:1:D: error: 'width' must be a number greater than 0 and at most 255
+s.jsonl:1:E: error: 'width' must be a number greater than 0 and at most 255
+s.jsonl:1:F: error: 'width' must be a number greater than 0 and at most 255

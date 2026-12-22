@@ -1,0 +1,8 @@
+exit: 1
+products.jsonl:1:A: error: property 'minimum' does not apply to type string
+products.jsonl:1:A: error: property 'scale' does not apply to type string
+products.jsonl:1:A: error: property 'unit' does not apply to type string
+products.jsonl:1:B: error: property 'enum' does not apply to type boolean
+products.jsonl:1:C: error: property 'formula' does not apply to type number
+products.jsonl:1:D: error: property 'timezone' does not apply to type date
+products.jsonl:1:E: error: property 'pattern' does not apply to type integer

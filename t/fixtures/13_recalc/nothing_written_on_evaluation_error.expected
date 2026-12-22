@@ -1,0 +1,2 @@
+exit: 1
+products.jsonl:3:C: error: division by zero

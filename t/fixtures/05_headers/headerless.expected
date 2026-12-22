@@ -1,0 +1,4 @@
+exit: 1
+products.jsonl:3:A: error: cell is an array
+products.jsonl:3:B: error: cell is an object
+products.jsonl:3:C: error: formula override in a headerless worksheet

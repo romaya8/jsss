@@ -1,0 +1,3 @@
+[{"heading":1,"name":"a","type":"integer"},{"name":"b","type":"integer"},{"name":"q","type":"integer","formula":"a/b"}]
+[1,1,0]
+[1,0,0]

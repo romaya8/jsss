@@ -1,0 +1,9 @@
+exit: 1
+products.jsonl:3:C: error: stale value 201, expected 200
+products.jsonl:4:C: error: stale value null, expected 200
+products.jsonl:5:C: error: stale value "200", expected 200
+products.jsonl:6:C: error: stale value 200.0, expected 200
+products.jsonl:7:C: error: stale value true, expected 200
+products.jsonl:7:D: error: stale value 241, expected 240
+products.jsonl:8:C: error: stale value null, expected 200
+products.jsonl:8:D: error: stale value null, expected 240

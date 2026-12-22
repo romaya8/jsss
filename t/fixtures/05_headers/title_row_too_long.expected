@@ -1,0 +1,2 @@
+exit: 1
+products.jsonl:1:C: error: title row longer than the column count

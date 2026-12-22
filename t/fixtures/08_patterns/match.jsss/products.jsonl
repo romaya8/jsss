@@ -1,0 +1,4 @@
+[{"heading":1,"name":"sku","type":"string","pattern":"^[A-Z]{3}-[0-9]{4}$"},{"name":"note","type":"string","pattern":"b"}]
+["BAT-0001","abc"]
+["bat-0001","xyz"]
+["BAT-00012",null]

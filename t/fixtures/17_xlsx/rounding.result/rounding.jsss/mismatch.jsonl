@@ -1,0 +1,4 @@
+[{"heading":1,"name":"item","title":"Item","type":"string"},{"display":"0.00","name":"net","title":"Net","type":"number"},{"display":"0.00","name":"gross","scale":100,"title":"Gross","type":"integer"}]
+["item1",1.23456,1200]
+["item2",2.23456,2400]
+["item3",3.23456,3600]

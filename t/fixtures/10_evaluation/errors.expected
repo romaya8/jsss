@@ -1,0 +1,5 @@
+exit: 1
+products.jsonl:2:D: error: division by zero
+products.jsonl:3:E: error: intermediate result out of range
+products.jsonl:3:F: error: intermediate result out of range
+products.jsonl:4:G: error: operand out of range

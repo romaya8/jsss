@@ -1,0 +1,13 @@
+exit: 1
+products.jsonl:1:A: error: 'title' must be a string
+products.jsonl:1:A: error: 'description' must be a string
+products.jsonl:1:A: error: 'display' must be a string
+products.jsonl:1:A: error: 'nullable' must be true or false
+products.jsonl:1:A: error: 'unique' must be true or false
+products.jsonl:1:B: error: 'scale' must be a power of ten from 1 to 10^15
+products.jsonl:1:C: error: 'scale' must be a power of ten from 1 to 10^15
+products.jsonl:1:D: error: 'scale' must be a power of ten from 1 to 10^15
+products.jsonl:1:E: error: 'unit' must be a string
+products.jsonl:1:F: error: invalid timezone "Europe Vienna"
+products.jsonl:1:G: error: 'pattern' must be a string
+products.jsonl:1:H: error: 'formula' must be a string

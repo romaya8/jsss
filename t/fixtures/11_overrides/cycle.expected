@@ -1,0 +1,7 @@
+exit: 1
+products.jsonl:2:B: warning: formula override
+products.jsonl:2:B: error: formula cycle through this override
+products.jsonl:3:B: warning: formula override
+products.jsonl:3:B: error: formula cycle through this override
+products.jsonl:4:A: warning: formula override
+products.jsonl:4:A: error: formula cycle through this override

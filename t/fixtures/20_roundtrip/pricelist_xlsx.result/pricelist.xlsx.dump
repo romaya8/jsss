@@ -1,0 +1,45 @@
+== Blades
+col A:A width=22.28515625
+col B:B width=21.5703125
+col C:C width=16.140625
+col D:D width=26.85546875
+col E:G width=11.5703125
+A1 t=s format=General f= v=Product #
+B1 t=s format=General f= v=Description
+C1 t=s format=General f= v=Type
+D1 t=s format=General f= v=Available
+Sizes
+F1 t=s format=General f= v=SRP (excl. 20% VAT)
+G1 t=s format=General f= v=SRP (incl VAT)
+A3 t=s format=General f= v=BLADES
+A4 t=s format=General f= v=Bl,Mars
+B4 t=s format=General f= v=Mars
+C4 t=s format=General f= v=Blade
+D4 t=s format=@ f= v=7 1/4"-12"
+F4 t=n format=[$€-2]\ #,##0.00 f=ROUND(G4*100*5/6,0)/100 v=12.5
+G4 t=n format=[$€-C07]\ #,##0.00 f= v=15
+A5 t=s format=General f= v=Bl,Pluto
+B5 t=s format=General f= v=Pluto (lightweight)
+C5 t=s format=General f= v=Blade
+D5 t=s format=@ f= v=8“-12“
+F5 t=n format=[$€-2]\ #,##0.00 f=ROUND(G5*100*5/6,0)/100 v=16.67
+G5 t=n format=[$€-C07]\ #,##0.00 f= v=20
+A6 t=s format=General f= v=Bl,Infinity
+B6 t=s format=General f= v=Infinity
+C6 t=s format=General f= v=Blade
+D6 t=s format=@ f= v=8"-12"
+F6 t=n format=[$€-2]\ #,##0.00 f=ROUND(G6*100*5/6,0)/100 v=20.83
+G6 t=n format=[$€-C07]\ #,##0.00 f= v=25
+A8 t=s format=General f= v=2nd BLADES
+A9 t=s format=General f= v=Bl,Alpha
+B9 t=s format=General f= v=Alpha
+C9 t=s format=General f= v=Blade
+D9 t=s format=@ f= v=7 ¾"-12” (¼" increments)
+F9 t=n format=[$€-2]\ #,##0.00 f=ROUND(G9*100*5/6,0)/100 v=25
+G9 t=n format=[$€-C07]\ #,##0.00 f= v=30
+A10 t=s format=General f= v=Bl,Beta
+B10 t=s format=General f= v=Beta
+C10 t=s format=General f= v=Blade
+D10 t=s format=@ f= v=6 1/4"-13" (1/4" increments)
+F10 t=n format=[$€-2]\ #,##0.00 f=ROUND(G10*100*5/6,0)/100 v=29.17
+G10 t=n format=[$€-C07]\ #,##0.00 f= v=35

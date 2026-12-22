@@ -1,0 +1,4 @@
+[{"heading":1,"name":"a","type":"integer"},{"name":"ratio","type":"number"},{"name":"seen","type":"timestamp"},{"name":"x","type":"integer","formula":"a+ratio*100+seen"}]
+[null,0.29,null,29]
+[1,null,1796398200,1796398201]
+[]

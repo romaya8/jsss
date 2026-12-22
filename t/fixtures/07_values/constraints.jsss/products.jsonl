@@ -1,0 +1,4 @@
+[{"heading":1,"name":"price","type":"integer","minimum":100,"maximum":1000},{"name":"vat","type":"integer","enum":[0,100,200]},{"name":"ratio","type":"number","enum":[1,0.5]},{"name":"code","type":"string","enum":["A","B"]},{"name":"seen","type":"timestamp","minimum":0}]
+[100,0,1.0,"A",0]
+[12,50,0.25,"a",-1]
+[1001,200,0.5,"B",null]

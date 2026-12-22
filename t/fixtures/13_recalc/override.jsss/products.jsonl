@@ -1,0 +1,3 @@
+[{"heading":1,"name":"price","type":"integer"},{"name":"quantity","type":"integer"},{"name":"net","type":"integer","formula":"price*quantity"},{"name":"gross","type":"integer","formula":"net+net*200/1000"}]
+[1250,4,{"value":1,"formula":"price*quantity-500","x-why":"discount"},1]
+[1250,4,{"formula":"price*quantity-500","value":4500},5400]

@@ -1,0 +1,11 @@
+convert
+types.ods
+roundtrip.result/types.jsss
+
+convert
+roundtrip.result/types.jsss
+roundtrip.result/types.xlsx
+
+convert
+roundtrip.result/types.xlsx
+roundtrip.result/back.jsss

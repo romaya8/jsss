@@ -1,0 +1,3 @@
+exit: 1
+products.jsonl:3:B: error: repeated value in unique column, first in line 2
+products.jsonl:4:A: error: repeated value in unique column, first in line 3

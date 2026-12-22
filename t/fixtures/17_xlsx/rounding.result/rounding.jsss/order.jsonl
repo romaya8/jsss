@@ -1,0 +1,4 @@
+[{"heading":1,"name":"item","title":"Item","type":"string"},{"display":"0.00","name":"double","title":"Double","type":"number"},{"display":"0.00","name":"triple","scale":100,"title":"Triple","type":"integer"},{"display":"0.00","formula":"gross*5/6","name":"net","scale":100,"title":"Net","type":"integer"},{"display":"0.00","name":"gross","scale":100,"title":"Gross","type":"integer"}]
+["item1",33.3333333333333,5000,1667,2000]
+["item2",16.6666666666667,2500,833,1000]
+["item3",11.6666666666667,1750,583,700]

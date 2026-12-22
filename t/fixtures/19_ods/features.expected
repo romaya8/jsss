@@ -1,0 +1,8 @@
+exit: 0
+features.ods:Report:: warning: chart not converted
+features.ods:Report:: warning: conditional formatting not converted
+features.ods:Report:: warning: data validation not converted
+features.ods:Report:: warning: visual formatting not converted
+features.ods:Report:A2: warning: comment not converted
+features.ods:Report:A6: warning: merged cells A6:B6 not converted, value kept
+features.ods:Report:C3: warning: formula SUM(B2:B3) not supported, value kept

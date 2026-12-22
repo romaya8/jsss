@@ -1,0 +1,4 @@
+exit: 0
+shared.xlsx:Orders:E: warning: no fixed scale fits, imported as number
+shared.xlsx:Orders:E2: warning: error value #DIV/0! imported as null
+shared.xlsx:Orders:E2: warning: formula A2/0 not supported, value kept

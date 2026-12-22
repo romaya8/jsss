@@ -1,0 +1,4 @@
+exit: 0
+export.jsss:Lager:B: warning: column name, unit not exported
+export.jsss:Lager:C: warning: column description not exported
+export.jsss:Lager:H: warning: time zone Europe/Vienna not stored

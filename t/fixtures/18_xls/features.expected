@@ -1,0 +1,6 @@
+exit: 0
+features.xls:Report:: warning: image not converted
+features.xls:Report:: warning: data validation not converted
+features.xls:Report:: warning: visual formatting not converted
+features.xls:Report:A2: warning: comment not converted
+features.xls:Report:A6: warning: merged cells A6:B6 not converted, value kept
