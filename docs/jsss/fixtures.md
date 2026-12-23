@@ -125,8 +125,9 @@ named `TARGET.dump` and deletes the binary:
 
 Source spreadsheets are committed binaries. Most are made by the generator
 script of their format in `dev/convert-sources/`; rerun the script after
-changing it and commit the regenerated sources. The `pricelist` sources are
-real files that no generator can reproduce: `pricelist.xls` was saved by
+changing it and commit the regenerated sources. The `pricelist` sources were
+saved by real spreadsheet applications, with fictitious products and prices,
+and no generator can reproduce them: `pricelist.xls` was saved by
 Excel with shared formulas, `pricelist.xlsx` by LibreOffice, and
 `pricelist.ods` was converted from that XLSX with
 `soffice --headless --convert-to ods`. `FIXIT` never touches sources.
