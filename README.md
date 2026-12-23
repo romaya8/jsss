@@ -125,6 +125,36 @@ installed, in the directory that `jsss docdir` prints.
   edit and convert workbooks with `jsss`; symlink
   `$(jsss docdir)/skills/jsss` into the agent's skill directory.
 
+## See also
+
+Related formats and tools. Some can replace JSSS, depending on what you need.
+
+- [Table File Format](https://github.com/workspace-sh/table-file-format): a
+  folder with a JSON schema and one JSON object per row. It has typed columns
+  and formulas, but stores no formula results.
+- [Frictionless Data Package](https://datapackage.org/standard/data-package/)
+  and [Table Schema](https://datapackage.org/standard/table-schema/): JSON
+  metadata, column types and constraints for tabular data, aimed at data
+  exchange and validation.
+- [CSV on the Web](https://www.w3.org/TR/tabular-metadata/): the W3C
+  vocabulary that describes columns, datatypes and validation of CSV files.
+- [Marksheet](https://github.com/mattsoldo/marksheet): a plain-text,
+  Git-friendly spreadsheet format with its own syntax and a Rust
+  implementation.
+- [GridMD](https://github.com/fledgeling-co/gridmd): a line-oriented,
+  Markdown-like spreadsheet format with one cell per line, aiming at full XLSX
+  fidelity.
+- CSV and TSV: the simplest text tables, without native types, column
+  metadata or formulas.
+- [SQLite](https://sqlite.org/): typed data and queries in a binary file
+  instead of plain text.
+- XLSX and ODS: full spreadsheet features in complex, application-oriented
+  files.
+- [SheetJS](https://sheetjs.com/) and
+  [Jspreadsheet](https://bossanova.uk/jspreadsheet/): JavaScript libraries,
+  the first to read and convert spreadsheet files, the second to build
+  spreadsheet interfaces in a browser.
+
 ## Author and license
 
 Written by Romaya. Contributors: Jozef Kutej (code, patches, bug reports,

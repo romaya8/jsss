@@ -316,6 +316,54 @@ to find the format classes.
 F<docs/jsss/specification.md>, F<docs/jsss/conversion.md>, the F<jsss> manual
 page.
 
+Related formats and tools. Some can replace JSSS, depending on what you need.
+
+=over 4
+
+=item L<Table File Format|https://github.com/workspace-sh/table-file-format>
+
+A folder with a JSON schema and one JSON object per row. It has typed columns
+and formulas, but stores no formula results.
+
+=item Frictionless L<Data Package|https://datapackage.org/standard/data-package/> and L<Table Schema|https://datapackage.org/standard/table-schema/>
+
+JSON metadata, column types and constraints for tabular data, aimed at data
+exchange and validation.
+
+=item L<CSV on the Web|https://www.w3.org/TR/tabular-metadata/>
+
+The W3C vocabulary that describes columns, datatypes and validation of CSV
+files.
+
+=item L<Marksheet|https://github.com/mattsoldo/marksheet>
+
+A plain-text, Git-friendly spreadsheet format with its own syntax and a Rust
+implementation.
+
+=item L<GridMD|https://github.com/fledgeling-co/gridmd>
+
+A line-oriented, Markdown-like spreadsheet format with one cell per line,
+aiming at full XLSX fidelity.
+
+=item CSV and TSV
+
+The simplest text tables, without native types, column metadata or formulas.
+
+=item L<SQLite|https://sqlite.org/>
+
+Typed data and queries in a binary file instead of plain text.
+
+=item XLSX and ODS
+
+Full spreadsheet features in complex, application-oriented files.
+
+=item L<SheetJS|https://sheetjs.com/> and L<Jspreadsheet|https://bossanova.uk/jspreadsheet/>
+
+JavaScript libraries, the first to read and convert spreadsheet files, the
+second to build spreadsheet interfaces in a browser.
+
+=back
+
 =head1 AUTHOR
 
 Romaya <romaya@jkelab.com>
